@@ -409,7 +409,7 @@ export const serviceCategories: ServiceCategory[] = [
         description: '5-session chin contouring with cryo and radiofrequency',
         longDescription: 'Define your jawline and reduce under-chin concerns with our 5-session package combining cryotherapy and radiofrequency technology. This targeted treatment tightens skin, reduces fat, and sculpts a more defined chin and jaw contour.',
         duration: '1 hour',
-        price: '$800',
+        price: '$1000',
         benefits: [
           'Defined jawline',
           'Reduced double chin',
